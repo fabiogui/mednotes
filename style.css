@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+/* Estilo da barra de ferramentas */
+#toolbar {
+    background-color: #ffffff;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px 8px 0 0; /* Arredonda os cantos de cima */
+    border-bottom: none;
+}
+
+/* Estilo dos botões na barra de ferramentas */
+#toolbar button, #toolbar select {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" */
+    font-family: Arial, sans-serif; /* Garante a mesma fonte */
+}
+
+/* Efeito quando o mouse passa por cima do botão */
+#toolbar button:hover, #toolbar select:hover {
+    background-color: #e9e9e9;
+}
+
+/* Estilo da nossa área de edição de texto */
+#editor {
+    width: 800px;
+    min-height: 400px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 0 0 8px 8px; /* Arredonda os cantos de baixo */
+    padding: 20px;
+    font-size: 16px;
+    outline: none; /* Remove a borda azul que aparece ao clicar */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Estilo para a linha horizontal dentro do editor */
+#editor hr {
+    border: none; /* Remove a borda padrão */
+    border-top: 3px solid #ccc; /* Cria uma linha fina e cinza */
+    margin: 20px 0; /* Adiciona um espaço vertical acima e abaixo da linha */
+}

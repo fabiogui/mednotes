@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedNotes</title>
+    <!-- Esta linha nova conecta nosso arquivo de estilo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+  
+<body>
+    
+        <h1>MedNotes</h1>
+     
+  
+    
+<div id="toolbar">
+        <!-- Grupo de Estilo de Fonte -->
+        <button onclick="formatar('bold')"><b>N</b></button>
+        <button onclick="formatar('italic')"><i>I</i></button> <!-- Botão Novo -->
+        <button onclick="formatar('underline')"><u>S</u></button>
+        <button onclick="formatar('backColor', 'yellow')">Destacar</button>
+
+        <!-- Grupo de Tamanho de Fonte -->
+        <select onchange="formatar('fontSize', this.value)">
+            <option value="1">Pequeno</option>
+            <option value="3" selected>Normal</option>
+            <option value="5">Grande</option>
+            <option value="7">Enorme</option>
+        </select>
+
+        <!-- Grupo de Alinhamento -->
+        <button onclick="formatar('justifyLeft')">Esquerda</button>
+        <button onclick="formatar('justifyCenter')">Centro</button>
+        <button onclick="formatar('justifyRight')">Direita</button>
+
+        <!-- Grupo de Ações -->
+        <button onclick="formatar('undo')">Desfazer</button> <!-- Botão Novo -->
+        <button onclick="formatar('redo')">Refazer</button> <!-- Botão Novo -->
+        <button onclick="inserirLinha()">Inserir Linha</button> <!-- Botão Novo -->
+    </div>
+
+    
+  
+    <div id="editor" contenteditable="true">
+        <p>Comece a escrever suas anotações aqui...</p>
+    </div>
+
+    <!-- Esta linha é nova e muito importante -->
+    <script src="script.js"></script>
+
+</body>
+</html>
